@@ -4,24 +4,11 @@ Programa de consola para apuntar tareas, marcarlas como completadas y conservarl
 
 > Caso académico del Máster en Big Data e Inteligencia Artificial (IEP).
 
+![Sesión en la consola: se añade una tarea y se muestran las pendientes](docs/sesion.svg)
+
 ## Qué problema resuelve
 
 Una lista de tareas en memoria se pierde al cerrar el programa. Este las guarda en un archivo JSON, así que la próxima vez siguen ahí.
-
-## Cómo se ve
-
-```text
-=== Gestor de Tareas ===
-1. Mostrar tareas pendientes
-2. Mostrar tareas completadas
-3. Agregar nueva tarea
-4. Marcar tarea como completada
-5. Salir
-Seleccione una opción: 1
-=== Tareas Pendientes ===
-1. Preparar la entrevista - Repasar las consultas SQL
-2. Entregar la práctica - Subir el informe
-```
 
 ## Tecnologías
 
@@ -43,6 +30,8 @@ Las tareas se guardan en `tareas.json`, en la carpeta desde la que se ejecuta.
 
 ```text
 gestor-tareas-python/
+├── docs/
+│   └── sesion.svg
 ├── .gitignore
 ├── LICENSE
 ├── README.md
